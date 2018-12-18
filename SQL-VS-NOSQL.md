@@ -9,3 +9,5 @@ Horizontal Scaling not easily possible .           Data only in one place (merge
 Limits for read after certain list .               Great performance for read and write
 
 Data distributed across various tables
+
+Don't use NOSQL if you have updates in your system as its the biggest disadvantage of it.
